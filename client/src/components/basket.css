@@ -1,0 +1,148 @@
+.basket{
+    background:#f8ede8;
+    min-height: 90vh;
+    vertical-align: middle;
+    display: flex;
+    font-family: sans-serif;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+.basket .title{
+    margin-bottom: 5vh;
+}
+.basket .card{
+    margin: auto;
+    max-width: 1000px;
+    width: 95%;
+    box-shadow: 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 1rem;
+    border: transparent;
+}
+@media(max-width:767px){
+   .basket .card{
+        margin: 3vh auto;
+    }
+}
+.basket .cart{
+    background-color: #fff;
+    padding: 4vh 5vh;
+    border-bottom-left-radius: 1rem;
+    border-top-left-radius: 1rem;
+}
+@media(max-width:767px){
+.basket    .cart{
+        padding: 4vh;
+        border-bottom-left-radius: unset;
+        border-top-right-radius: 1rem;
+    }
+}
+.basket .summary{
+    background-color: #ddd;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    padding: 4vh;
+    color: rgb(65, 65, 65);
+}
+@media(max-width:767px){
+.basket    .summary{
+    border-top-right-radius: unset;
+    border-bottom-left-radius: 1rem;
+    }
+}
+.basket .summary .col-2{
+    padding: 0;
+}
+.basket .summary .col-10
+{
+    padding: 0;
+}.basket .row{
+    margin: 0;
+}
+.basket .title b{
+    font-size: 3rem;
+}
+.basket .main2{
+    margin: 0;
+    padding: 2vh 0;
+    width: 100%;
+}
+.basket .col-2, .col{
+    padding: 0 1vh;
+}
+.basket a{
+    padding: 0 1vh;
+}
+.basket .close{
+    margin-left: auto;
+    font-size: 0.7rem;
+}
+.basket img{
+    width: 10rem;
+}
+.basket .back-to-shop{
+    margin-top: 4.5rem;
+}
+.basket h5{
+    margin-top: 7vh;
+}
+.basket hr{
+    margin-top: 1.25rem;
+}
+.basket form{
+    padding: 2vh 0;
+}
+.basket select{
+    border: 1px solid rgba(0, 0, 0, 0.137);
+    padding: 1.5vh 1vh;
+    margin-bottom: 4vh;
+    outline: none;
+    width: 100%;
+    background-color: rgb(247, 247, 247);
+}
+.basket input{
+    border: 1px solid rgba(0, 0, 0, 0.137);
+    padding: 1vh;
+    margin-bottom: 4vh;
+    outline: none;
+    width: 100%;
+    background-color: rgb(247, 247, 247);
+}
+.basket input:focus::-webkit-input-placeholder
+{
+      color:transparent;
+}
+.basket .btn{
+    background-color: #000;
+    border-color: #000;
+    color: white;
+    width: 100%;
+    font-size: 0.7rem;
+    margin-top: 4vh;
+    padding: 1vh;
+    border-radius: 0;
+}
+.basket .btn:focus{
+    box-shadow: none;
+    outline: none;
+    box-shadow: none;
+    color: white;
+    -webkit-box-shadow: none;
+    -webkit-user-select: none;
+    transition: none; 
+}
+.basket .btn:hover{
+    color: white;
+}
+.basket a{
+    color: black; 
+}
+.basket a:hover{
+    color: black;
+    text-decoration: none;
+}
+ #code{
+    background-image: linear-gradient(to left, rgba(255, 255, 255, 0.253) , rgba(255, 255, 255, 0.185)), url("https://img.icons8.com/small/16/000000/long-arrow-right.png");
+    background-repeat: no-repeat;
+    background-position-x: 95%;
+    background-position-y: center;
+}
